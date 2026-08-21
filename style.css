@@ -1,0 +1,82 @@
+* {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    background-color: #cf8b9b;
+    color: #471a24;
+}
+
+#cscreen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 800px;
+  background-color: #e49#cf8b9b;
+}
+
+button {
+  font-size: 24px;
+  padding: 10px 15px;
+  border: 2px solid #330610;
+  background-color: #da6c82;
+  color: #330610;
+}
+
+#message {
+  display: none;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  margin: auto;
+  width: 400px;
+  height: 180px;
+  background-color: #db9dac;
+  border: 2px solid #581d29;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#mainc {
+    display: none;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+}
+
+.me {
+    background-color: #f88fa6;
+    border: 3px solid #a04f61;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 20px auto;
+    width: 800px;
+    
+}
+
+p {
+    text-align: center;
+    color: #581d29;
+}
+
+.imgs {
+  text-align: center;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image img {
+  width: 300px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 500px;   
+  border: 3px solid #581d29;
+}
